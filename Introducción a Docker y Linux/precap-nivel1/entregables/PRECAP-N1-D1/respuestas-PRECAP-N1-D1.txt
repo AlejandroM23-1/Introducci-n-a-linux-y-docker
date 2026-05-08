@@ -1,0 +1,44 @@
+Feedback VIDEOS:
+1. ¿Alguna lección fue confusa o el instructor asumió algo que no tenías claro?
+	Todo claro nada confuso.
+2. ¿Qué comando te costó más reproducir en tu propia terminal?
+	Ningun comando se complico al reproducir todos fueron especificos y claros.
+3. ¿Pudiste seguir todas las lecciones sin bloqueos? Si no — ¿cuál te trabó?
+	Si se pudo seguir las lecciones sin bloqueos.
+
+Feedback BloqueA:
+1. ¿Algún comando falló? ¿Cuál fue el error exacto?
+	Ningun comando fallo.
+2. ¿Las predicciones coincidieron con lo real? ¿Cuál fue la más sorprendente?
+	Si, ls -la /etc/ muestra archivos ocultos con sus permisos respectivos en la ruta especifica,
+	La diferencia entre rm y rm -rf es que uno es para borrado simple y el otro para forzado,
+	Cd sin ningun argumento nos lleva al inicio 
+3. ¿Puedes navegar carpetas sin pensar en qué comando usar? SÍ / NO / PARCIAL
+	Si, se hace uso de los comandos segun el ejercicio se entiende de forma clara y sencilla.
+
+Feedback BloqueB:
+1. ¿Los permisos 600 vs 644 quedaron claros? Si no — ¿qué parte fue confusa?
+	Si, se explica como 600 solo da permisos de escritura y lectura al usuario local y 644,
+	da permisos de escritura y lectura al usuario local ademas de permisos de lectura a grupos y usuarios terceros.
+2. ¿La variable OPENCLAW_ENV persistió en la nueva terminal? SÍ / NO — si no, ¿qué pasó?
+	Si la variable OPENCLAW_ENV si persistio por que se ejecuto de forma correcta con export.
+3. ¿Pudiste matar el proceso sleep sin errores? SÍ / NO — si no, ¿qué error salió?
+	Si se logro matar el procesos sleep de forma correcta, tal vez un error al principio se podria cometer
+	ya que el proceso sleep se ejecuta y no permite acceder a la terminal, se tiene que optar por abrir una segunda ventana
+	para poder continuar con los comandos de kill y visualizar el proceso en ejecucion antes de que termine.
+
+Reflexion final:
+¿Qué comando del día vas a usar más en el Sprint 2? ¿Por qué?
+Comandos que mas se utilizaran que vimos hoy sera cd con ruta especifica, ls, ps. 
+¿Qué fue lo más confuso del día?
+Nada fue confuso el dia de hoy todo el contenido es claro y sencillo de entender.
+¿Las predicciones del Bloque A coincidieron con la realidad?
+Si las lecciones de A son exactamente replicables y casi cotidianas en la realidad.
+¿La variable de entorno persistió en nueva terminal? SÍ / NO
+SI, se creo correctamente la variable con export.
+¿Puedes explicar la diferencia entre chmod 600 y chmod 644 sin mirar apuntes?
+SI, chmod 600  solo otorga permisos a el usuario local mas no a los grupos ni usuarios terceros, a diferencia de chmod 644 que otorga permisos no solo 
+al usuario local sino tambien a los grupos y usuarios terceros solo permisos de lectura.
+¿Qué harías diferente si volviera a hacer este día?
+Creo que todo esta correctamente segmentado, no cambiaria nada de el ejercicio esta correctamente nivelado y comprensible.
+
